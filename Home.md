@@ -5,7 +5,7 @@ Ele permite aos usuários adicionar, remover e visualizar contatos. O código in
 
 Para visualizar a documentação, consulte:
 
-[Arquitetura](arquitetura), para informações sobre a arquitetura utilizada no software;
+[Arquitetura](https://github.com/cesar1014/Projeto-Agenda-/wiki/Arquitetura--Agenda), para informações sobre a arquitetura utilizada no software;
 
 [Tecnologias](), para informações sobre as tecnologias e as licenças dos softwares utilizados;
 
