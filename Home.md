@@ -7,6 +7,6 @@ Para visualizar a documentação, consulte:
 
 [Arquitetura](https://github.com/cesar1014/Projeto-Agenda-/wiki/Arquitetura--Agenda), para informações sobre a arquitetura utilizada no software;
 
-[Tecnologias](), para informações sobre as tecnologias e as licenças dos softwares utilizados;
+[Tecnologias](https://github.com/cesar1014/Projeto-Agenda-/wiki/Tecnologias-agenda), para informações sobre as tecnologias e as licenças dos softwares utilizados;
 
 [Documentação](), para visualização dos requisitos e demais informações sobre a documentação do sistema.
