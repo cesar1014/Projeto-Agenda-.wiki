@@ -6,4 +6,4 @@ Por favor, consulte as seções a seguir de acordo com o desejado:
 
 [Requisitos](https://github.com/cesar1014/Projeto-Agenda-/wiki/Requisitos-Agenda), para consultar os requisitos do sistema;
 
-[Dicionário de Dados](https://github.com/cesar1014/Projeto-Agenda-/wiki/Diagrama-de-Classes-Agenda), para consultar o dicionário de dados do sistema.
+[Dicionário de Dados](Dicionário de Dados), para consultar o dicionário de dados do sistema.
