@@ -1,9 +1,11 @@
 ## AGENDA TELEFÔNICA
-Este é um simples programa utilizado como exemplo para a disciplina de Projeto e Desenvolvimento de Sistemas I, do curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas do Instituto Federal de São Paulo, campus Barretos.
+
+Este é um programa de agenda telefônica desenvolvido como exemplo para a disciplina de Projeto e Desenvolvimento de Sistemas, do curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas do Instituto Federal de São Paulo, campus Barretos. 
+Ele permite aos usuários adicionar, remover e visualizar contatos. O código inclui validação do formato do número de telefone fornecido pelos usuários.
 
 Para visualizar a documentação, consulte:
 
-[Arquitetura](google.com), para informações sobre a arquitetura utilizada no software;
+[Arquitetura](arquitetura), para informações sobre a arquitetura utilizada no software;
 
 [Tecnologias](), para informações sobre as tecnologias e as licenças dos softwares utilizados;
 
