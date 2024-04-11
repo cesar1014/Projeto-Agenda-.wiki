@@ -1,9 +1,9 @@
 Por favor, consulte as seções a seguir de acordo com o desejado:
 
-[Casos de Uso](CasosdeusoAgenda), para consultar os casos de uso do sistema;
+[Casos de Uso](https://github.com/cesar1014/Projeto-Agenda-/wiki/Casos-de-uso-Agenda), para consultar os casos de uso do sistema;
 
-[Diagrama de Classes](DiagramadeClassesAgenda), para consultar o diagrama de classes do sistema;
+[Diagrama de Classes](https://github.com/cesar1014/Projeto-Agenda-/wiki/Diagrama-de-Classes-Agenda), para consultar o diagrama de classes do sistema;
 
-[Requisitos](RequisitosAgenda), para consultar os requisitos do sistema;
+[Requisitos](https://github.com/cesar1014/Projeto-Agenda-/wiki/Requisitos-Agenda), para consultar os requisitos do sistema;
 
-[Dicionário de Dados](DicionáriodeDadosAgenda), para consultar o dicionário de dados do sistema.
+[Dicionário de Dados](https://github.com/cesar1014/Projeto-Agenda-/wiki/Diagrama-de-Classes-Agenda), para consultar o dicionário de dados do sistema.
