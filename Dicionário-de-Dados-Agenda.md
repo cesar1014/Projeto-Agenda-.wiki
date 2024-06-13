@@ -1,5 +1,3 @@
-# Dicionário de Dados
-
 O dicionário de dados é utilizado para documentar as estruturas de dados e funcionalidades de sistemas que utilizam armazenamento permanente.
 
 ## Base de dados
