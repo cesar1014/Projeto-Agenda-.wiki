@@ -4,7 +4,7 @@ O dicionário de dados é utilizado para documentar as estruturas de dados e fun
 
 ## Base de dados
 
-A base de dados do sistema deve possuir o nome `AgendaTelefonica`. Ela deve estar contida no SQL Server 2022 Express Edition, podendo ser executada tanto nativamente quanto em um container no Docker. A conexão com o banco de dados deve ser feita utilizando o usuário `admin` e a senha `S3nh@F0rte`, conectando sempre na porta `1433`.
+O sistema utiliza um arquivo de texto (`contatos.txt`) para armazenar as informações dos contatos. Cada contato é armazenado em duas linhas consecutivas: a primeira linha contém o nome do contato e a segunda linha contém o número de telefone.
 
 ## Tabelas
 
