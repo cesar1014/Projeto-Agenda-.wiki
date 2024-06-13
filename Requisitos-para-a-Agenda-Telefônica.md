@@ -1,5 +1,4 @@
-# Requisitos para a Agenda Telefônica
-## Requisitos Funcionais
+# Requisitos Funcionais
 
 ### Adicionar Contato
 
@@ -44,7 +43,7 @@ Processamento: Verificar se o número de telefone corresponde ao padrão definid
 
 Saída: Resultado da validação (válido ou inválido).
 
-## Requisitos Não Funcionais
+# Requisitos Não Funcionais
 
 ### Usabilidade
 
