@@ -1,5 +1,3 @@
-O dicionário de dados é utilizado para documentar as estruturas de dados e funcionalidades de sistemas que utilizam armazenamento permanente.
-
 ## Base de dados
 
 O sistema utiliza um arquivo de texto (`contatos.txt`) para armazenar as informações dos contatos. Cada contato é armazenado em duas linhas consecutivas: a primeira linha contém o nome do contato e a segunda linha contém o número de telefone.
