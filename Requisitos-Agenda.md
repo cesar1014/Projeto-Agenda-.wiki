@@ -1,6 +1,4 @@
-# Requisitos da Agenda Telefônica
-
-## Requisitos Funcionais
+# Requisitos Funcionais
 
 ### RF01 - Carregar Contatos
 Descrição: O sistema deve carregar os contatos armazenados no arquivo `contatos.txt` ao iniciar.
@@ -37,7 +35,7 @@ Descrição: O sistema deve permitir que o usuário saia da aplicação.
 Entrada: Escolha de sair do sistema.
 Saída: Contatos salvos e aplicação encerrada.
 
-## Requisitos Não Funcionais
+# Requisitos Não Funcionais
 
 ### RNF01 - Interface de Usuário
 Descrição: O sistema deve ter uma interface de linha de comando (CLI) que permita ao usuário interagir com a aplicação.
